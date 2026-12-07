@@ -1,0 +1,6 @@
+base_model: Qwen/Qwen3-0.6B
+adapter_path: outputs/dpo_qwen3_0.6b
+device: auto
+max_new_tokens: 12
+model_version: skill-clf-v0.1
+internal_token: customer-internal-token

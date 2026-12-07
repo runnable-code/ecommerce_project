@@ -1,0 +1,39 @@
+[project]
+name = "skill-classifier"
+version = "0.1.0"
+description = "电商客服技能码小模型：数据生成、LoRA/DPO 训练与推理服务"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.11.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.7.0",
+    "transformers>=4.51.0",
+    "datasets>=3.0.0",
+    "peft>=0.14.0",
+    "trl>=0.14.0",
+    "accelerate>=1.0.0",
+    "pyyaml>=6.0.0",
+    "httpx>=0.28.1",
+]
+serve = [
+    "fastapi>=0.116.0",
+    "uvicorn[standard]>=0.35.0",
+    "torch>=2.7.0",
+    "transformers>=4.51.0",
+    "peft>=0.14.0",
+    "pyyaml>=6.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skill_classifier"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

@@ -1,0 +1,39 @@
+model_name: Qwen/Qwen3-0.6B
+
+# 全量数据：train 3,408 / dev 296；样本集在 *.sample.jsonl。
+train_file: data/sft/train.jsonl
+eval_file: data/sft/dev.jsonl
+output_dir: outputs/sft_qwen3_0.6b
+
+# 系统提示词约 718 个中文字符，512 可能截断 assistant 标签，留足到 1024。
+max_length: 1024
+num_train_epochs: 3
+# RTX 5090 32GB：0.6B + LoRA 可放心用 32 甚至 64；显存不足时降到 16。
+per_device_train_batch_size: 32
+per_device_eval_batch_size: 32
+gradient_accumulation_steps: 1
+learning_rate: 2.0e-4
+logging_steps: 10
+save_total_limit: 2
+bf16: true
+fp16: false
+gradient_checkpointing: true
+seed: 42
+
+# 训练观测：以 eval_loss 判断收敛；连续 patience 次评估无超过 min_delta 的改善即认为收敛。
+metrics:
+  min_delta: 1.0e-4
+  patience: 2
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj

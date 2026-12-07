@@ -1,0 +1,18 @@
+{"prompt": "我申请了退货，怎么还没人审核", "completion": "after_sales_service"}
+{"prompt": "退款为什么被拒绝了", "completion": "after_sales_service"}
+{"prompt": "上一轮客服：您是要查物流还是售后？\n用户：售后", "completion": "after_sales_service"}
+{"prompt": "上一轮客服：请问您要查询哪个订单的物流？\n用户：昨天买的那单", "completion": "logistics_service"}
+{"prompt": "快递员电话是多少", "completion": "logistics_service"}
+{"prompt": "物流几天能到", "completion": "logistics_service"}
+{"prompt": "1+1等于几", "completion": "none"}
+{"prompt": "上一轮客服：请问您还需要其他帮助吗？\n用户：不用了，谢谢", "completion": "none"}
+{"prompt": "你们老板是谁", "completion": "none"}
+{"prompt": "上一轮客服：请问您要取消哪个订单？\n用户：ORDER_001", "completion": "order_service"}
+{"prompt": "我要取消订单 ORDER_001", "completion": "order_service"}
+{"prompt": "订单 ORDER_008 的收货人是谁", "completion": "order_service"}
+{"prompt": "七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "会员有什么权益", "completion": "policy_service"}
+{"prompt": "上一轮客服：您是要查询商品详情还是平台规则？\n用户：平台规则", "completion": "policy_service"}
+{"prompt": "这个台灯能调亮度吗", "completion": "product_service"}
+{"prompt": "我想买一双42码的篮球鞋", "completion": "product_service"}
+{"prompt": "你们家空气炸锅是什么容量", "completion": "product_service"}

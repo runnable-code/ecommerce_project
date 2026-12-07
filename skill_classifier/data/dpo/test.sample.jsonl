@@ -1,0 +1,10 @@
+{"prompt": "换货的商品什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "退货已经寄出，什么时候退款", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我的包裹被放在驿站了，怎么取", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我的快递现在到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "今天天气怎么样", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想把订单 ORDER_009 的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我的订单为什么还没处理", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "什么情况下不能退货", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "运费怎么计算", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "这台笔记本的屏幕有多大", "chosen": "product_service", "rejected": "none"}

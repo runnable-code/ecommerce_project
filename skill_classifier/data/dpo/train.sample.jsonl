@@ -1,0 +1,40 @@
+{"prompt": "我的退款金额不对", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_012 的退款申请需要补充什么", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下我的售后记录", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我要申请换货", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_006 的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我申请退款三天了，怎么还没到账", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_001 现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "这个快递需要本人签收吗", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_013 的快递为什么停了两天", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我的快递为什么被退回了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我的包裹显示已签收但我没收到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "快递显示派送中，今天能到吗", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_004 的物流信息", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的包裹卡在中转站了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_005 的配送进度", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "谢谢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "在吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我随便看看", "chosen": "none", "rejected": "product_service"}
+{"prompt": "帮我确认一下订单 ORDER_010 的收件地址", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_007", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_008 能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我的订单可以取消吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我昨天下的单怎么还没发货", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_001 什么时候能发货", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我看看订单 ORDER_002 的进度", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_003 显示待发货，正常吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "退货运费谁承担", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "售后申请的有效期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "七天无理由退货的规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "发票怎么开", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "价格保护规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "有没有适合跑步的耳机推荐", "chosen": "product_service", "rejected": "none"}
+{"prompt": "这个手机壳支持无线充电吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "这个电饭煲是几升的", "chosen": "product_service", "rejected": "none"}

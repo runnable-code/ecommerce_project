@@ -1,0 +1,49 @@
+# 技能码标签定义与边界规则
+# 训练数据、系统提示词、评测都以本文件为准。
+
+labels:
+  product_service:
+    description: 商品搜索、商品详情、规格、价格、实时库存
+    examples:
+      - 有没有适合跑步的耳机推荐
+      - 这个手机壳支持无线充电吗
+  order_service:
+    description: 订单列表、订单详情、订单状态、金额、取消订单、修改收货地址
+    examples:
+      - 我的订单现在是什么状态
+      - 我要取消订单 ORDER_001
+  logistics_service:
+    description: 发货进度、快递公司、运单号、物流轨迹、配送异常
+    examples:
+      - 我的快递现在到哪了
+      - 订单 ORDER_001 的运单号是多少
+  after_sales_service:
+    description: 用户实际发起的退款、退货、换货申请及其处理进度
+    examples:
+      - 我申请退款三天了，怎么还没到账
+      - 我的退货进度到哪了
+  policy_service:
+    description: 平台通用规则、售后政策、帮助说明，不针对某一笔具体业务
+    examples:
+      - 七天无理由退货的规则是什么
+      - 退款一般多久到账
+  none:
+    description: 日常寒暄、非电商话题、信息不足无法归类
+    examples:
+      - 你好
+      - 今天天气怎么样
+
+boundary_rules:
+  - 用户查询某一笔具体订单、商品、售后单时，优先归入对应业务技能，而不是 policy_service。
+  - 用户询问平台通用规则、政策或帮助说明时归入 policy_service；一旦涉及自己的实际申请或进度，归入 after_sales_service。
+  - “快递到哪了”“物流进度”“运单号”“派送异常”归入 logistics_service；“订单状态”“订单金额”“取消订单”“改地址”归入 order_service。
+  - 多条消息或多意图时，以最新一条消息的主要诉求为准。
+  - 一条消息包含多个诉求时，以需要实际业务动作的那个为准。
+  - 日常寒暄、非电商话题、信息不足无法判断时输出 none。
+
+confusion_pairs:
+  - [order_service, logistics_service]
+  - [after_sales_service, policy_service]
+  - [order_service, after_sales_service]
+  - [policy_service, order_service]
+  - [product_service, none]

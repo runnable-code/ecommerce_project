@@ -1,0 +1,60 @@
+[project]
+name = "ecommerce-service"
+version = "1.0.0"
+description = "电商项目统一运行环境（ai_service + customer_service）"
+requires-python = ">=3.12"
+dependencies = [
+    # Web 框架 / 服务运行
+    "fastapi>=0.116.0",
+    "uvicorn[standard]>=0.35.0",
+    "python-multipart>=0.0.32",
+    "httpx>=0.28.1",
+
+    # 配置与数据模型
+    "pydantic>=2.11.0",
+    "pydantic-settings>=2.10.1",
+
+    # 数据库 / 缓存
+    "sqlalchemy[asyncio]>=2.0.41",
+    "psycopg[binary]>=3.2.9",
+    "redis>=6.2.0",
+
+    # 鉴权
+    "pyjwt>=2.10.1",
+
+    # 大模型 / Agent
+    "langchain>=1.0.0,<2.0.0",
+    "langchain-core>=1.0.0,<2.0.0",
+    "langchain-openai>=1.0.0,<2.0.0",
+    "langchain-deepseek>=1.0.0,<2.0.0",
+    "langgraph>=1.0.0,<2.0.0",
+    "typesafe-sdk>=0.7.5",
+
+    # 文档解析
+    "pypdf>=6.21.4",
+]
+
+[project.optional-dependencies]
+# 仅在需要打开 / 运行 Notebook 时安装：uv sync --extra notebook
+notebook = [
+    "notebook>=7.6.3",
+]
+
+[dependency-groups]
+# 开发与测试：uv sync 默认会安装 dev 组
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.uv]
+# 本项目只是统一的依赖清单，本身不作为 Python 包安装。
+package = false
+
+[tool.pytest.ini_options]
+testpaths = [
+    "ai_service/ai_project/test",
+]
+pythonpath = [
+    "ai_service",
+    "customer_service",
+]

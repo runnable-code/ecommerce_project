@@ -1,0 +1,13 @@
+services:
+  skill-classifier:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8003:8003"
+    volumes:
+      # 模型文件不打进镜像，运行时挂载；adapter_path 在 serve.yaml 中配置。
+      - ../outputs:/app/outputs:ro
+    environment:
+      - SKILL_CLASSIFIER_CONFIG=/app/configs/serve.yaml
+    restart: unless-stopped

@@ -1,0 +1,298 @@
+{"prompt": "麻烦看一下，我的退款一直处理中", "completion": "after_sales_service"}
+{"prompt": "客服你好，售后单 AS_007现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问订单 ORDER_058的退货进度到哪了", "completion": "after_sales_service"}
+{"prompt": "另外，售后单 AS_014现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_004的售后申请通过了吗", "completion": "after_sales_service"}
+{"prompt": "再问一下，我的退款审核很慢", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_004的售后申请通过了吗", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，售后单 AS_018现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "帮我查一下，售后单 AS_014现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问我的退款审核很慢", "completion": "after_sales_service"}
+{"prompt": "再问一下，售后单 AS_001现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "帮我查一下，售后单 AS_013现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "售后单 AS_003现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "你好，售后单 AS_013现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "你好，我的退款审核很慢", "completion": "after_sales_service"}
+{"prompt": "再问一下，我的退款一直处理中", "completion": "after_sales_service"}
+{"prompt": "订单 ORDER_058的换货什么时候寄出", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，售后单 AS_008现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_058的换货什么时候寄出", "completion": "after_sales_service"}
+{"prompt": "我想问一下，售后单 AS_003现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "另外，售后单 AS_021现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_058的售后申请通过了吗", "completion": "after_sales_service"}
+{"prompt": "客服你好，我的退款审核很慢", "completion": "after_sales_service"}
+{"prompt": "另外，售后单 AS_018现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "售后单 AS_007现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "客服你好，售后单 AS_001现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "客服你好，售后单 AS_017现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "售后单 AS_022现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "再问一下，售后单 AS_007现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问售后单 AS_001现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "另外，售后单 AS_017现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "另外，售后单 AS_028现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，售后单 AS_017现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，售后单 AS_028现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_004的售后申请通过了吗", "completion": "after_sales_service"}
+{"prompt": "我想问一下，售后单 AS_014现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问售后单 AS_028现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问售后单 AS_013现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "你好，售后单 AS_017现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "我想问一下，售后单 AS_021现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问售后单 AS_021现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问我的退款一直处理中", "completion": "after_sales_service"}
+{"prompt": "再问一下，售后单 AS_022现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "售后单 AS_018现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "麻烦看一下，售后单 AS_008现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "客服你好，售后单 AS_008现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，售后单 AS_003现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "请问售后单 AS_022现在是什么状态", "completion": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_058发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "帮我查一下，我的台灯快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_029什么时候能送到", "completion": "logistics_service"}
+{"prompt": "请问订单 ORDER_017什么时候能送到", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_058发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_052什么时候能送到", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_009什么时候能送到", "completion": "logistics_service"}
+{"prompt": "你好，订单 ORDER_044什么时候能送到", "completion": "logistics_service"}
+{"prompt": "请问订单 ORDER_054什么时候能送到", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_040什么时候能送到", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_057发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_018什么时候能送到", "completion": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_001发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_007发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "你好，订单 ORDER_018什么时候能送到", "completion": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_040发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "另外，我的篮球鞋快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "你好，订单 ORDER_040发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "另外，订单 ORDER_029什么时候能送到", "completion": "logistics_service"}
+{"prompt": "请问订单 ORDER_027的运单号是多少", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_060发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "顺便问一下，我的扫地机器人快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_044什么时候能送到", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_052什么时候能送到", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_047什么时候能送到", "completion": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_040什么时候能送到", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_017什么时候能送到", "completion": "logistics_service"}
+{"prompt": "帮我查一下，我的保温杯快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "你好，我的电饭煲快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_046的物流到哪了", "completion": "logistics_service"}
+{"prompt": "你好，订单 ORDER_035发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_054什么时候能送到", "completion": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_046的物流到哪了", "completion": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_001什么时候能送到", "completion": "logistics_service"}
+{"prompt": "请问我的电饭煲快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_003发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_027的运单号是多少", "completion": "logistics_service"}
+{"prompt": "你好，订单 ORDER_001发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_007发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，我的篮球鞋快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "请问订单 ORDER_003发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "客服你好，我的台灯快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "请问订单 ORDER_009什么时候能送到", "completion": "logistics_service"}
+{"prompt": "另外，我的扫地机器人快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "客服你好，我的保温杯快递怎么还没到", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_035发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_047什么时候能送到", "completion": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_057发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_001什么时候能送到", "completion": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_060发的是哪家快递", "completion": "logistics_service"}
+{"prompt": "你是什么模型", "completion": "none"}
+{"prompt": "麻烦说一下怎么提高跑步速度", "completion": "none"}
+{"prompt": "辛苦啦", "completion": "none"}
+{"prompt": "再会", "completion": "none"}
+{"prompt": "感谢解答", "completion": "none"}
+{"prompt": "非常感谢", "completion": "none"}
+{"prompt": "你叫什么名字", "completion": "none"}
+{"prompt": "先这样", "completion": "none"}
+{"prompt": "你累不累", "completion": "none"}
+{"prompt": "有人吗", "completion": "none"}
+{"prompt": "我想知道怎么提高跑步速度", "completion": "none"}
+{"prompt": "顺便问一下，今天天气怎么样", "completion": "none"}
+{"prompt": "可以可以", "completion": "none"}
+{"prompt": "这个怎么用", "completion": "none"}
+{"prompt": "早上好", "completion": "none"}
+{"prompt": "你有什么功能", "completion": "none"}
+{"prompt": "怎么提高跑步速度", "completion": "none"}
+{"prompt": "你能说英语吗", "completion": "none"}
+{"prompt": "回头见", "completion": "none"}
+{"prompt": "我想知道今天天气怎么样", "completion": "none"}
+{"prompt": "你喜欢什么", "completion": "none"}
+{"prompt": "不用了谢谢", "completion": "none"}
+{"prompt": "好的", "completion": "none"}
+{"prompt": "你们公司在哪里", "completion": "none"}
+{"prompt": "嗯嗯", "completion": "none"}
+{"prompt": "你好", "completion": "none"}
+{"prompt": "收到谢谢", "completion": "none"}
+{"prompt": "你是谁开发的", "completion": "none"}
+{"prompt": "你住在哪里", "completion": "none"}
+{"prompt": "拜拜啦", "completion": "none"}
+{"prompt": "早上好呀", "completion": "none"}
+{"prompt": "麻烦说一下今天天气怎么样", "completion": "none"}
+{"prompt": "多谢帮忙", "completion": "none"}
+{"prompt": "你会什么", "completion": "none"}
+{"prompt": "早安", "completion": "none"}
+{"prompt": "我走了", "completion": "none"}
+{"prompt": "下次聊", "completion": "none"}
+{"prompt": "顺便问一下，怎么提高跑步速度", "completion": "none"}
+{"prompt": "就这样吧", "completion": "none"}
+{"prompt": "谢谢你的耐心", "completion": "none"}
+{"prompt": "对了，今天天气怎么样", "completion": "none"}
+{"prompt": "1+1等于几", "completion": "none"}
+{"prompt": "行吧", "completion": "none"}
+{"prompt": "没别的事了", "completion": "none"}
+{"prompt": "对了，怎么提高跑步速度", "completion": "none"}
+{"prompt": "多谢", "completion": "none"}
+{"prompt": "你好呀", "completion": "none"}
+{"prompt": "你们老板是谁", "completion": "none"}
+{"prompt": "今天天气怎么样", "completion": "none"}
+{"prompt": "你能帮我写一首诗吗", "completion": "none"}
+{"prompt": "我的订单显示已支付，是真的吗", "completion": "order_service"}
+{"prompt": "再问一下，订单 ORDER_025现在是什么状态", "completion": "order_service"}
+{"prompt": "客服你好，订单 ORDER_042现在是什么状态", "completion": "order_service"}
+{"prompt": "订单 ORDER_018买了哪些东西", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_006的金额是多少", "completion": "order_service"}
+{"prompt": "顺便问一下，我要取消订单 ORDER_001", "completion": "order_service"}
+{"prompt": "再问一下，订单 ORDER_034能改收货地址吗", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_019能改收货地址吗", "completion": "order_service"}
+{"prompt": "订单 ORDER_033买了哪些东西", "completion": "order_service"}
+{"prompt": "请问订单 ORDER_015买了哪些东西", "completion": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_043现在是什么状态", "completion": "order_service"}
+{"prompt": "帮我查一下上周买的订单", "completion": "order_service"}
+{"prompt": "麻烦看一下，我要取消订单 ORDER_004", "completion": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_053能改收货地址吗", "completion": "order_service"}
+{"prompt": "订单 ORDER_002 能改收货地址吗", "completion": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_008买了哪些东西", "completion": "order_service"}
+{"prompt": "我昨天下的单怎么还没发货", "completion": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_003现在是什么状态", "completion": "order_service"}
+{"prompt": "订单 ORDER_035买了哪些东西", "completion": "order_service"}
+{"prompt": "另外，我要取消订单 ORDER_004", "completion": "order_service"}
+{"prompt": "另外，订单 ORDER_026现在是什么状态", "completion": "order_service"}
+{"prompt": "客服你好，订单 ORDER_025现在是什么状态", "completion": "order_service"}
+{"prompt": "上一轮客服：您是要查订单状态还是物流进度？\n用户：订单状态", "completion": "order_service"}
+{"prompt": "订单 ORDER_019买了哪些东西", "completion": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_009买了哪些东西", "completion": "order_service"}
+{"prompt": "再问一下，订单 ORDER_006的金额是多少", "completion": "order_service"}
+{"prompt": "订单 ORDER_056能改收货地址吗", "completion": "order_service"}
+{"prompt": "再问一下，订单 ORDER_023能改收货地址吗", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_005的金额是多少", "completion": "order_service"}
+{"prompt": "帮我查一下前天买的订单", "completion": "order_service"}
+{"prompt": "订单 ORDER_028能改收货地址吗", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_058现在是什么状态", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_002买了哪些东西", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_023能改收货地址吗", "completion": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_034能改收货地址吗", "completion": "order_service"}
+{"prompt": "订单 ORDER_032买了哪些东西", "completion": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_027能改收货地址吗", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_028能改收货地址吗", "completion": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_008现在是什么状态", "completion": "order_service"}
+{"prompt": "麻烦看一下，我要取消订单 ORDER_054", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_056能改收货地址吗", "completion": "order_service"}
+{"prompt": "你好，我要取消订单 ORDER_059", "completion": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_048现在是什么状态", "completion": "order_service"}
+{"prompt": "另外，订单 ORDER_056的金额是多少", "completion": "order_service"}
+{"prompt": "订单 ORDER_003 买了哪些东西", "completion": "order_service"}
+{"prompt": "帮我看看我的订单列表", "completion": "order_service"}
+{"prompt": "帮我找一下上周买的订单", "completion": "order_service"}
+{"prompt": "我要取消订单 ORDER_001", "completion": "order_service"}
+{"prompt": "订单 ORDER_008 的收货人是谁", "completion": "order_service"}
+{"prompt": "帮我查一下我最近买的那个订单", "completion": "order_service"}
+{"prompt": "再确认一下，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "退货运费的规则是什么", "completion": "policy_service"}
+{"prompt": "你好，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "客服你好，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "打扰一下，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "我想问一下，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "你们平台关于商品保修是怎么规定的", "completion": "policy_service"}
+{"prompt": "你们平台关于价格保护是怎么规定的", "completion": "policy_service"}
+{"prompt": "顺便问一下，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "支持优惠券吗", "completion": "policy_service"}
+{"prompt": "请问取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "商品保修的规则是什么", "completion": "policy_service"}
+{"prompt": "打扰一下，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "麻烦问一下，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "支持商品保修吗", "completion": "policy_service"}
+{"prompt": "价格保护怎么计算", "completion": "policy_service"}
+{"prompt": "优惠券的规则是什么", "completion": "policy_service"}
+{"prompt": "另外想问一下，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "关于这个，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "你们平台关于优惠券是怎么规定的", "completion": "policy_service"}
+{"prompt": "你们平台七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "麻烦问一下，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "我想了解取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "退货运费有什么要求", "completion": "policy_service"}
+{"prompt": "你好，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "打扰一下，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "价格保护的规则是什么", "completion": "policy_service"}
+{"prompt": "我想问一下，取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "商品保修怎么计算", "completion": "policy_service"}
+{"prompt": "退货运费怎么计算", "completion": "policy_service"}
+{"prompt": "你们平台关于退货运费是怎么规定的", "completion": "policy_service"}
+{"prompt": "再确认一下，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "顺便问一下，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "请问你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "价格保护有什么要求", "completion": "policy_service"}
+{"prompt": "另外想问一下，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "你们平台取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "商品保修有什么要求", "completion": "policy_service"}
+{"prompt": "客服你好，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "优惠券怎么计算", "completion": "policy_service"}
+{"prompt": "关于这个，七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "你们平台你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "请问七天无理由退货的规则是什么", "completion": "policy_service"}
+{"prompt": "取消订单有什么限制", "completion": "policy_service"}
+{"prompt": "优惠券有什么要求", "completion": "policy_service"}
+{"prompt": "你好，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "我想问一下，你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "我想了解你们支持哪些售后政策", "completion": "policy_service"}
+{"prompt": "支持价格保护吗", "completion": "policy_service"}
+{"prompt": "支持退货运费吗", "completion": "policy_service"}
+{"prompt": "这个保温杯支持防水吗", "completion": "product_service"}
+{"prompt": "有没有适合办公的笔记本", "completion": "product_service"}
+{"prompt": "这款扫地机器人的重量是多少", "completion": "product_service"}
+{"prompt": "这个手机壳有哪些颜色", "completion": "product_service"}
+{"prompt": "儿童书包适合几年级的孩子", "completion": "product_service"}
+{"prompt": "这款笔记本的刷新率是多少", "completion": "product_service"}
+{"prompt": "这款相机的重量是多少", "completion": "product_service"}
+{"prompt": "这个台灯有哪些颜色", "completion": "product_service"}
+{"prompt": "这个篮球鞋多少钱", "completion": "product_service"}
+{"prompt": "这款显示器的刷新率是多少", "completion": "product_service"}
+{"prompt": "蓝牙音箱适合旅行吗", "completion": "product_service"}
+{"prompt": "这个耳机多少钱", "completion": "product_service"}
+{"prompt": "这款洗衣机的噪音大不大", "completion": "product_service"}
+{"prompt": "这个手机壳支持无线充电吗", "completion": "product_service"}
+{"prompt": "这个儿童书包多少钱", "completion": "product_service"}
+{"prompt": "这个台灯多少钱", "completion": "product_service"}
+{"prompt": "这个空气炸锅支持定时吗", "completion": "product_service"}
+{"prompt": "这个行李箱多少钱", "completion": "product_service"}
+{"prompt": "这个保温杯多少钱", "completion": "product_service"}
+{"prompt": "这个羽绒服有哪些颜色", "completion": "product_service"}
+{"prompt": "保温杯有货吗", "completion": "product_service"}
+{"prompt": "耳机适合送女朋友吗", "completion": "product_service"}
+{"prompt": "这个蓝牙音箱有哪些颜色", "completion": "product_service"}
+{"prompt": "这个智能手表有哪些颜色", "completion": "product_service"}
+{"prompt": "这个扫地机器人有哪些颜色", "completion": "product_service"}
+{"prompt": "有没有适合送女朋友的耳机", "completion": "product_service"}
+{"prompt": "保温杯适合送父母吗", "completion": "product_service"}
+{"prompt": "这款空气炸锅的功率是多少", "completion": "product_service"}
+{"prompt": "帮我搜一下降噪耳机", "completion": "product_service"}
+{"prompt": "最近蓝牙音箱有什么优惠", "completion": "product_service"}
+{"prompt": "这款保温杯的容量是多少", "completion": "product_service"}
+{"prompt": "我想买一件XXL码的羽绒服", "completion": "product_service"}
+{"prompt": "相机有货吗", "completion": "product_service"}
+{"prompt": "这个台灯支持折叠吗", "completion": "product_service"}
+{"prompt": "这个智能手表多少钱", "completion": "product_service"}
+{"prompt": "手机壳有货吗", "completion": "product_service"}
+{"prompt": "上一轮客服：您是要查询商品库存还是平台规则？\n用户：商品库存", "completion": "product_service"}
+{"prompt": "这个相机多少钱", "completion": "product_service"}
+{"prompt": "儿童书包适合学生吗", "completion": "product_service"}
+{"prompt": "这个洗面奶多少钱", "completion": "product_service"}
+{"prompt": "行李箱适合通勤吗", "completion": "product_service"}
+{"prompt": "这个耳机支持蓝牙连接吗", "completion": "product_service"}
+{"prompt": "这个面膜多少钱", "completion": "product_service"}
+{"prompt": "这个智能手表支持无线充电吗", "completion": "product_service"}
+{"prompt": "洗面奶有货吗", "completion": "product_service"}
+{"prompt": "这个台灯能调亮度吗", "completion": "product_service"}
+{"prompt": "显示器有货吗", "completion": "product_service"}
+{"prompt": "羽绒服有货吗", "completion": "product_service"}
+{"prompt": "最近羽绒服有什么优惠", "completion": "product_service"}
+{"prompt": "有没有适合办公的显示器", "completion": "product_service"}

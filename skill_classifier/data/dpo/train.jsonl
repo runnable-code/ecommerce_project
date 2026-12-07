@@ -1,0 +1,1340 @@
+{"prompt": "帮我查一下，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_026的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_006的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_027的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_033的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_035的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_009的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_016的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_056的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_003的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_002的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_030的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_037的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_028的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_040的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_024的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_013的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_013的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_030的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_048的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_041的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_006的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_045的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_036的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_036的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_060的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_015的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_020的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_012的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_006现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_027的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_020的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_049的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_028的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_057的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_031的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_040的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_026的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我的退款还没到账", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_034的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_021的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_042的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_045的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_016现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_037的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_007的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_020现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_041的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_027的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_034的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_055的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_050的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_020的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_006的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我前天申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_014的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_007的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_036的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_029的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_005的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_021的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_009的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_008的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_041的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_020的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_060的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_054的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_027的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_047的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_040的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_019的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_037的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_038的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_056的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_013的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_051的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_024的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我上个月申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_048的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_036的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_044的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_010现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_021的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_041的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_059的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_029的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_052的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_006的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_011现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_026的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_027的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_018的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_006的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_008的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_009现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_035的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_010的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_010的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "售后单 AS_004现在是什么状态", "chosen": "after_sales_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_033的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_005的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_005的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_002的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_017的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_019的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_059的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_055的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_057的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_030的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_015现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_042的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_020的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我上周申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_034的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_022的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_012的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_035的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_006的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_007的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_034的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我刚才申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_038的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_052的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_023的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_037的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_002的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_008的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_030的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_047的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_021的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_041的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_037的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_005的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_028的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_007的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_040的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_034的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_036的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_011的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_009的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_048的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_032的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_027现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_012的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_001的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_032的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_026的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_007的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_041的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_009的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_005的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_028的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_004的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_001的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_027的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_008的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_001的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我今天上午申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_021的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_013的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_023的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_029的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_028的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_030的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_003的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "麻烦看一下，订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_005的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_037的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_040的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "帮我查一下，订单 ORDER_038的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我上周申请退货，还没人审核", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_007的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_006 的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_024的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_022的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_019的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_040的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_021的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_012的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_014现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我想问一下，订单 ORDER_007的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_025的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_036的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_041的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "你好，订单 ORDER_030的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_011的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_034的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_012的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_002的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_029的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_054的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "另外，订单 ORDER_025的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_013的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_034的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_006的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_018的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_018的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_026的售后申请通过了吗", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_018的换货什么时候寄出", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_031的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "再问一下，订单 ORDER_018的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "请问订单 ORDER_019的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_014的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_016的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_033的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_020的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "顺便问一下，订单 ORDER_008的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_025现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_039的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "订单 ORDER_021的退货进度到哪了", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "售后单 AS_008现在是什么状态", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "我前几天申请退款，怎么还没到账", "chosen": "after_sales_service", "rejected": "policy_service"}
+{"prompt": "客服你好，订单 ORDER_034的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_021的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_045发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_017的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_029的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_020的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_028的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_012的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_035的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_018的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_007的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_059发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_006的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_044的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_050发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_060什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "快递显示待揽收是什么意思", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我的耳机快递怎么还没到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_039什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_007的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_054的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_029的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_030的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_011什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_043发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_031的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_002发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_024的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_034什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_031的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_015的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_026什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_006什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_002的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_016发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_009的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_004的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_006的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_023什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "这个快递需要本人签收吗", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_004的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_006的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_039的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_050的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_013的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_053的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_024的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_011的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_039发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_037的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_026的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_049的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_049什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_050什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_011的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_037的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_045的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_030的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_048的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_014的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_034的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_055什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_058的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_035的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_018的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_007的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_031的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_009的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_021的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_029的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_015什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_012的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_021的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_036发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_013 的快递为什么停了两天", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_013的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_022发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_047发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_021的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_036的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_022的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_034的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_018的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_007的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_024的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_029发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_010的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_034的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_026的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_029的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_007的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_033的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我的笔记本快递怎么还没到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_048什么时候能送到", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_042发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_026的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_019的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_029的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下订单 ORDER_057的运单号", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_021发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_012发的是哪家快递", "chosen": "logistics_service", "rejected": "after_sales_service"}
+{"prompt": "快递显示派送中，今天能到吗", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_004 的物流信息", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的包裹被退回了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_015的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_058什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_022的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_037的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_020的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_010的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_048发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_037的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_035的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_024的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_014发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_040的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_033发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_010发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_019的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_012的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_004的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_006的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_007的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_035什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_012的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_011的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_024的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_032的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_015的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_043的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的台灯快递怎么还没到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_015的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_002的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_010的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_015的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_011的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_003发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_022的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_009的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_013什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_052的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_006发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_018什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_049的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_019发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的蓝牙音箱快递怎么还没到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_022的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "快递显示运输中是什么意思", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_021的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_022的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_025的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_026的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_009的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_038什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_054的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_035的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_013的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_031的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_031发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_016的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_034发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_019的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_056发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_038的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_004什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_051发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_032发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_033的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_019的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_002的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_035的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_003的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_002的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_028的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的羽绒服快递怎么还没到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的行李箱快递怎么还没到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我想问一下，订单 ORDER_008的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_022什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_019的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_030的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "麻烦看一下，订单 ORDER_015的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_036的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_005的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_029的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_018的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_031的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "我的保温杯快递怎么还没到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_008发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下订单 ORDER_008的运单号", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_037的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "另外，订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_004的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "请问订单 ORDER_027的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_034的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "客服你好，订单 ORDER_013的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_002的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_044什么时候能送到", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "帮我查一下，订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_044的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_032的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_015发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_018发的是哪家快递", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "再问一下，订单 ORDER_014的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "订单 ORDER_001的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，订单 ORDER_018的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "你好，订单 ORDER_023的物流到哪了", "chosen": "logistics_service", "rejected": "order_service"}
+{"prompt": "关于这个，圆的面积怎么算", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，猫为什么怕水", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，圆的面积怎么算", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，上海天气如何", "chosen": "none", "rejected": "product_service"}
+{"prompt": "感谢你的帮助", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，什么是递归", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，周末去哪里玩", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，你是谁", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，怎么减肥", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下你是机器人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道你会弹钢琴吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，圆的面积怎么算", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，昨晚的球赛谁赢了", "chosen": "none", "rejected": "product_service"}
+{"prompt": "怎么减肥", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，100乘以3是多少", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，感冒了怎么办", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问什么是人工智能", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你会弹钢琴吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，月亮为什么会变形", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，最近有什么好看的剧", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，你会弹钢琴吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，最近有什么好看的剧", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，Python怎么做排序", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下番茄是水果吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，你相信外星人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，你叫什么名字", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问什么是黑洞", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下猫为什么怕水", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，怎么才能睡得好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，你会弹钢琴吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "可以", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道附近有什么好吃的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道地球为什么是圆的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道你叫什么名字", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下世界上最高的山是哪座", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，你喜欢什么音乐", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，你是谁", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，明天会下雨吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你有男朋友吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "星星为什么会发光", "chosen": "none", "rejected": "product_service"}
+{"prompt": "一天有多少小时呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "最近有什么好看的剧", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，人为什么要睡觉", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，月亮为什么会变形", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问周末去哪里玩", "chosen": "none", "rejected": "product_service"}
+{"prompt": "给我讲个笑话", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，周末去哪里玩", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你会唱歌吗呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "有人在吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，海水为什么是咸的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道什么是黑洞", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，晚上吃什么好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "晚上吃什么好呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，猫为什么怕水", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，你是机器人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "猫为什么怕水", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，你相信外星人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，恐龙为什么灭绝", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，怎么才能睡得好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下怎么才能睡得好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，番茄是水果吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，明天会下雨吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "谢谢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，你喜欢什么音乐", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道为什么天空是蓝色的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "明白了谢谢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，1+1等于几", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道现在几点了", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你是机器人吗呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "恐龙为什么灭绝", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下附近有什么好吃的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "1+1等于几呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "怎么减肥呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "番茄是水果吗呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "北京今天冷吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，你是机器人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "附近有什么好吃的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，你是机器人吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下怎么减肥", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，现在几点了", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，你是谁", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，番茄是水果吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下北京今天冷吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，地球为什么是圆的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "好的好的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下晚上吃什么好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，怎么提高记忆力", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，Python怎么做排序", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，你有男朋友吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下最近有什么好看的剧", "chosen": "none", "rejected": "product_service"}
+{"prompt": "鲸鱼是鱼吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下什么是递归", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你是谁呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "地球为什么是圆的呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，你会唱歌吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想问一下，什么是递归", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，怎么提高记忆力", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问你是谁", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，什么是黑洞", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，晚上吃什么好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "什么是人工智能呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "鲸鱼是鱼吗呢", "chosen": "none", "rejected": "product_service"}
+{"prompt": "hello", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，为什么天空是蓝色的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "昨晚的球赛谁赢了", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问番茄是水果吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问9的平方根是多少", "chosen": "none", "rejected": "product_service"}
+{"prompt": "您好呀", "chosen": "none", "rejected": "product_service"}
+{"prompt": "关于这个，你是谁", "chosen": "none", "rejected": "product_service"}
+{"prompt": "什么是人工智能", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下周末去哪里玩", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下明天会下雨吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道月亮为什么会变形", "chosen": "none", "rejected": "product_service"}
+{"prompt": "不用了", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你从哪里来", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问你能说英语吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，月亮为什么会变形", "chosen": "none", "rejected": "product_service"}
+{"prompt": "为什么天空是蓝色的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "顺便问一下，明天会下雨吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "人为什么会做梦", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道人为什么要睡觉", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道你有男朋友吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，人为什么会做梦", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，番茄是水果吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "我想知道晚上吃什么好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，北京今天冷吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "对了，你能说英语吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问怎么才能睡得好", "chosen": "none", "rejected": "product_service"}
+{"prompt": "你会唱歌吗", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问海水为什么是咸的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "麻烦说一下地球为什么是圆的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "请问什么是递归", "chosen": "none", "rejected": "product_service"}
+{"prompt": "地球为什么是圆的", "chosen": "none", "rejected": "product_service"}
+{"prompt": "另外，1+1等于几", "chosen": "none", "rejected": "product_service"}
+{"prompt": "订单 ORDER_055现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_020现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_031", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_041", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_018的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_017现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_046能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_059买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_001现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_042", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_009现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_045能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_039的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_007现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_015现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_014", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_047现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_053的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_006", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_005买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_023", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_012现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_045", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_018现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_055的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_035现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_051的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_048", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_058买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_003的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_010现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_030", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_012的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_008的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_006的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_040买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_051能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_024的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_020现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_007现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_052的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_020现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_020买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_021的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_014的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_050的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_019现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，订单 ORDER_005现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我确认一下订单 ORDER_010 的收件地址", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_058", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_039", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_035", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_011现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_056", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_019现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_010现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_043的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_013的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_017现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_011现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "另外，订单 ORDER_016现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_015现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_060的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_006现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_016现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_030现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_022", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_003买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_001的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_020现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_039的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦看一下，订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_001现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_033能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_057的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_002能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_006现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，订单 ORDER_019现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_043买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_004买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_036", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_037能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_006现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_032能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_024的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_050", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_036的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_003", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_022买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_054现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_050现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_021的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我想把订单 ORDER_008的地址改一下", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_007", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_017买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_005现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_052能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_009", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_055能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_039能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_012能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "我要取消订单 ORDER_029", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_014能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_052买了哪些东西", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_023的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_026的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "你好，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "再问一下，订单 ORDER_005现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "帮我查一下，订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_033现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_025的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_003能改收货地址吗", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "请问订单 ORDER_007现在是什么状态", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_047的金额是多少", "chosen": "order_service", "rejected": "after_sales_service"}
+{"prompt": "订单 ORDER_001 什么时候能发货", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我看看订单 ORDER_002 的进度", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_010现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_003现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_001现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_053现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_025现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_015现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_007买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_046现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_029的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_009买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_019现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_053", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_015现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_008现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_027的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_003现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_003现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_023买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_038能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_008买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_016现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_008能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_041的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_017能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_044的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_057买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_025现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_024", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_011现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_005的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_040的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_027能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_025现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_011现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_002现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_019的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_032的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_054能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_017现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_051的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_015能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_020现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我查一下上个月买的订单", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_009现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_014的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_043能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_025", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_006现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_038", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_021", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_034现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_032的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_015现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "你好，订单 ORDER_021现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_028买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_048现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_001能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_036的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_007的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_026买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我查一下刚才买的订单", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_008", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_060现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_029能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_035的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "帮我查一下，订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "顺便问一下，订单 ORDER_019现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_011", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_011的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_008现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_020的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_047能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_007现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_020能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_017现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_006现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我前天下的单怎么还没发货", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_013买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_024现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_054", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_038现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "再问一下，订单 ORDER_012现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_027", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_044能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_013现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_004的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_031现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_040", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_021买了哪些东西", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_017", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_010", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_025现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_049", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_013的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_001现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "客服你好，订单 ORDER_011现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_054的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_027现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_055的金额是多少", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_031的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我要取消订单 ORDER_037", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_004现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "麻烦看一下，订单 ORDER_014现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_023现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "请问订单 ORDER_022现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_026的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_041现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "另外，订单 ORDER_012现在是什么状态", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_023能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想把订单 ORDER_009的地址改一下", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_016能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_018能改收货地址吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "订单 ORDER_003 显示待发货，正常吗", "chosen": "order_service", "rejected": "logistics_service"}
+{"prompt": "我想问一下，预售商品可以退吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台售后申请的有效期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，开箱验货有什么规定", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "企业采购怎么开票", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台什么情况下不能退货", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "七天无理由退货有什么要求", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，退款审核需要多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解优惠券可以叠加使用吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，运费怎么计算", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，会员有什么权益", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，支持货到付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解会员有什么权益", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，什么情况下不能退货", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "发票有什么要求", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解签收时需要注意什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解支持分期付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，支持货到付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台运费怎么计算", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解换货需要多长时间", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，商品保修期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，运费怎么计算", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，预售商品可以退吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，发票怎么开", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，价格保护规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问支持分期付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，平台怎么处理假货", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问退款审核需要多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，积分怎么获得", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问什么情况下不能退货", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，退款审核需要多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问开箱验货有什么规定", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问退货运费谁承担", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，配送范围包括哪些地区", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，会员等级怎么升级", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台关于积分是怎么规定的", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，支持货到付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "退款一般几天到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，运费险怎么用", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问换货需要多长时间", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，配送范围包括哪些地区", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，支持分期付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问签收时需要注意什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，开箱验货有什么规定", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，配送范围包括哪些地区", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，退款可以退到哪些账户", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，会员等级怎么升级", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，退款后优惠券会退回吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，退货运费谁承担", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，积分会过期吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，积分怎么获得", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台发票怎么开", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "积分的规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问会员等级怎么升级", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，商品保修期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，企业采购怎么开票", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，开箱验货有什么规定", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台配送范围包括哪些地区", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，运费险理赔流程是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，退款可以退到哪些账户", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，签收时需要注意什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解运费险理赔流程是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "支持七天无理由退货吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，退款后优惠券会退回吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "限购规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，退款可以退到哪些账户", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，未成年人可以下单吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，支持分期付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台企业采购怎么开票", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，会员等级怎么升级", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，会员等级怎么升级", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，发票可以开哪些类型", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问积分怎么获得", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，企业采购怎么开票", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台支持分期付款吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "七天无理由退货怎么计算", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，优惠券可以叠加使用吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，会员有什么权益", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想了解积分怎么获得", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，商品降价了可以补差价吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "请问退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "我想问一下，会员可以免运费吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，会员有什么权益", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "发票怎么开", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "退款可以退到哪些账户", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "麻烦问一下，退款一般多久到账", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，退款审核需要多久", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，支持上门取件吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "签收时需要注意什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "再确认一下，支持上门取件吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "另外想问一下，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，发票怎么开", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "打扰一下，运费怎么计算", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，退货对商品完好有什么要求", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台积分怎么获得", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台运费险理赔流程是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "顺便问一下，优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "客服你好，签收时需要注意什么", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，退款后优惠券会退回吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "关于这个，换货需要多长时间", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你们平台预售商品可以退吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "你好，未成年人可以下单吗", "chosen": "policy_service", "rejected": "after_sales_service"}
+{"prompt": "货到付款有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，发票怎么开", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "运费险怎么计算", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "会员等级怎么升级", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台发票可以开哪些类型", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问运费怎么计算", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，支持分期付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问未成年人可以下单吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问配送范围包括哪些地区", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "发票怎么计算", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "积分会过期吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "麻烦问一下，维修保修范围包括哪些", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，会员有什么权益", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，支持分期付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，优惠券可以叠加使用吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "会员权益有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台关于运费险是怎么规定的", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，退款一般多久到账", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "麻烦问一下，会员可以免运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，商品保修期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，签收时需要注意什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，退货运费谁承担", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，商品保修期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，配送范围包括哪些地区", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解发票怎么开", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，会员可以免运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，商品保修期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问商品降价了可以补差价吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，优惠券可以叠加使用吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，开箱验货有什么规定", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，开箱验货有什么规定", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，退货运费谁承担", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，什么情况下不能退货", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，退货对商品完好有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，企业采购怎么开票", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台会员等级怎么升级", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，支持上门取件吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，发票可以开哪些类型", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，配送范围包括哪些地区", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，平台怎么处理假货", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，积分会过期吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，退款后优惠券会退回吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "麻烦问一下，商品保修期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "支持货到付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台关于货到付款是怎么规定的", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解配送范围包括哪些地区", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台退款审核需要多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "货到付款的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台未成年人可以下单吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，发票怎么开", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解退款后优惠券会退回吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台会员可以免运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，退货运费谁承担", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，价格保护规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，发票可以开哪些类型", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，运费险理赔流程是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，支持分期付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，支持分期付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，退款一般多久到账", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，优惠券的使用规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，退款一般多久到账", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，退货运费谁承担", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，支持上门取件吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，退款可以退到哪些账户", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，签收时需要注意什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解平台怎么处理假货", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，企业采购怎么开票", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "麻烦问一下，支持分期付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "支持积分吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，支持货到付款吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，会员有什么权益", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "积分有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "优惠券可以叠加使用吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，会员等级怎么升级", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "另外想问一下，运费险理赔流程是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，发票可以开哪些类型", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，签收时需要注意什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，开箱验货有什么规定", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问商品保修期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解会员等级怎么升级", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，退货对商品完好有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台开箱验货有什么规定", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，积分怎么获得", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "顺便问一下，支持上门取件吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，退货对商品完好有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "客服你好，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，平台怎么处理假货", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，售后申请的有效期是多久", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，预售商品可以退吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "退款一般几个工作日到账", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "打扰一下，换货需要多长时间", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，退款可以退到哪些账户", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "关于这个，换货需要自己承担运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你们平台修改收货地址的规则是什么", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "你好，平台支持哪些支付方式", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "再确认一下，会员可以免运费吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解退货对商品完好有什么要求", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想了解客服的工作时间是什么时候", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "麻烦问一下，平台怎么处理假货", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "请问运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "运费险怎么用", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "我想问一下，支持上门取件吗", "chosen": "policy_service", "rejected": "order_service"}
+{"prompt": "帮我找一款500元以内的台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算100元，想买台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1000元，想买扫地机器人", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款300元以内的羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款50元以内的洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款100元以内的扫地机器人", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款300元以内的蓝牙音箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款200元以内的零食", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款300元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算800元，想买耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "机械键盘有粉色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1000元，想买儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "笔记本有白色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算300元，想买相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1500元以内的洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款100元以内的相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1000元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款800元以内的保温杯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款300元以内的台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "台灯有白色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算200元，想买洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算300元，想买显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款100元以内的笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款100元以内的电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款800元以内的洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "篮球鞋有黑色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的零食", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算50元，想买篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买手机壳", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的零食", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算200元，想买显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的面膜", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "有没有适合跑步的耳机推荐", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算50元，想买笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "篮球鞋有蓝色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算2000元，想买篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款100元以内的耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款800元以内的蓝牙音箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算2000元，想买相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买蓝牙音箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款200元以内的空气炸锅", "chosen": "product_service", "rejected": "none"}
+{"prompt": "相机有白色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的面膜", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1000元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1500元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1000元以内的零食", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1500元以内的行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "耳机有粉色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1000元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算800元，想买笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1000元以内的耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算300元，想买电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的保温杯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算300元，想买羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的蓝牙音箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算2000元，想买手机壳", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款100元以内的儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款500元以内的相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算2000元，想买显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "相机有黑色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款800元以内的笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算100元，想买保温杯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1000元以内的显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "蓝牙音箱有白色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1000元以内的笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款1000元以内的显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款300元以内的手机壳", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1000元以内的笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算200元，想买笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款2000元以内的洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款800元以内的显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算100元，想买智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的面膜", "chosen": "product_service", "rejected": "none"}
+{"prompt": "行李箱有黑色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "这个蓝牙音箱支持防水吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款300元以内的羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款300元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买洗面奶", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1500元，想买保温杯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款50元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1500元以内的行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算200元，想买耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算800元，想买篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款800元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款500元以内的相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款500元以内的电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款50元以内的手机壳", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算100元，想买儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算2000元，想买空气炸锅", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款800元以内的耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算200元，想买电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款50元以内的扫地机器人", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款1500元以内的篮球鞋", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款2000元以内的羽绒服", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买笔记本", "chosen": "product_service", "rejected": "none"}
+{"prompt": "保温杯有黑色的吗", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算800元，想买蓝牙音箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款300元以内的儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买相机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款50元以内的行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款800元以内的显示器", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款300元以内的儿童书包", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算500元，想买面膜", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算50元，想买耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款500元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算1000元，想买台灯", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的机械键盘", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我找一款200元以内的智能手表", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款500元以内的耳机", "chosen": "product_service", "rejected": "none"}
+{"prompt": "帮我推荐一款800元以内的行李箱", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算800元，想买电饭煲", "chosen": "product_service", "rejected": "none"}
+{"prompt": "预算100元，想买空气炸锅", "chosen": "product_service", "rejected": "none"}

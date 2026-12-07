@@ -1,0 +1,113 @@
+# ============================================================
+# 电商项目总体 .gitignore（根目录，递归生效）
+# ============================================================
+
+# -------------------- Python --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyo
+*.pyd
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+MANIFEST
+
+# -------------------- 虚拟环境 --------------------
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# uv（uv.lock 需要提交，不要忽略）
+.uv/
+
+# -------------------- 环境变量 / 密钥 --------------------
+# .env 中含 JWT_SECRET、LLM_API_KEY 等敏感信息，禁止提交
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# -------------------- IDE / 编辑器 --------------------
+.idea/
+.vscode/
+*.iml
+.vs/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+.history/
+
+# -------------------- 操作系统 --------------------
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -------------------- 日志 / 运行时 --------------------
+logs/
+*.log
+*.pid
+*.pid.lock
+.runtime/
+
+# -------------------- 测试 / 缓存 --------------------
+.pytest_cache/
+.cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyright/
+
+# -------------------- Jupyter --------------------
+.ipynb_checkpoints/
+.jupyter/
+
+# -------------------- Node / 前端 --------------------
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-integrity
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+
+# -------------------- 数据库 / 临时文件 --------------------
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.db-journal
+*.db-wal
+*.db-shm
+*.bak
+tmp/
+*.tmp
+
+# -------------------- 本地工具 --------------------
+.claude/settings.local.json

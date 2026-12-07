@@ -1,0 +1,18 @@
+{"prompt": "退货已经寄出，什么时候退款", "completion": "after_sales_service"}
+{"prompt": "换货的商品什么时候寄出", "completion": "after_sales_service"}
+{"prompt": "退货物流已经签收，为什么还没退款", "completion": "after_sales_service"}
+{"prompt": "订单 ORDER_001 的物流信息", "completion": "logistics_service"}
+{"prompt": "我的快递显示派送中，今天能到吗", "completion": "logistics_service"}
+{"prompt": "订单 ORDER_003 的快递单号是多少", "completion": "logistics_service"}
+{"prompt": "你是谁", "completion": "none"}
+{"prompt": "今天天气怎么样", "completion": "none"}
+{"prompt": "你能帮我写一首诗吗", "completion": "none"}
+{"prompt": "帮我查一下我最近买的那个订单", "completion": "order_service"}
+{"prompt": "上一轮客服：请问您要查询哪一笔订单？\n用户：昨天买的那笔", "completion": "order_service"}
+{"prompt": "我下了两单，哪一单还没付款", "completion": "order_service"}
+{"prompt": "商品保修期是多久", "completion": "policy_service"}
+{"prompt": "什么情况下不能退货", "completion": "policy_service"}
+{"prompt": "运费怎么计算", "completion": "policy_service"}
+{"prompt": "上一轮客服：请问您要找什么类型的产品？\n用户：适合送女朋友的", "completion": "product_service"}
+{"prompt": "这件羽绒服有XL码吗", "completion": "product_service"}
+{"prompt": "扫地机器人能清理地毯吗", "completion": "product_service"}

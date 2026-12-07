@@ -1,0 +1,29 @@
+model_name: Qwen/Qwen3-0.6B
+
+# 必须指向 SFT 产出的 LoRA 适配器目录。
+sft_adapter_path: outputs/sft_qwen3_0.6b
+
+# 全量数据：train 1,340 / dev 80；样本集在 *.sample.jsonl。
+train_file: data/dpo/train.jsonl
+eval_file: data/dpo/dev.jsonl
+output_dir: outputs/dpo_qwen3_0.6b
+
+beta: 0.1
+# TRL 1.17+ 只支持 max_length（prompt+completion 总长度）。
+max_length: 1024
+num_train_epochs: 1
+# DPO 需要同时跑策略模型和参考模型，5090 32GB 建议 16 起步。
+per_device_train_batch_size: 16
+per_device_eval_batch_size: 16
+gradient_accumulation_steps: 1
+learning_rate: 5.0e-6
+logging_steps: 10
+save_total_limit: 2
+bf16: true
+gradient_checkpointing: true
+seed: 42
+
+# 训练观测：以 eval_loss 判断收敛；DPO 的 reward 指标也会自动写入 metrics.jsonl。
+metrics:
+  min_delta: 1.0e-4
+  patience: 2
